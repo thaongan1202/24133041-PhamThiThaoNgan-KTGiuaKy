@@ -1,0 +1,3 @@
+<%@ page pageEncoding="UTF-8" %>
+<c:if test="${not empty notice}"><p class="message" role="status"><c:out value="${notice}"/></p></c:if>
+<c:if test="${not empty error}"><p class="message bad" role="alert"><c:out value="${error}"/></p></c:if>

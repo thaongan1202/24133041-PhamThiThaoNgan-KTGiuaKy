@@ -1,0 +1,2 @@
+<%@ page pageEncoding="UTF-8" %>
+<span class="pill ${state}">${state=='PENDING'?'Chờ duyệt':(state=='APPROVED'?'Đã duyệt':'Từ chối')}</span>

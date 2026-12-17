@@ -1,0 +1,7 @@
+<sitemesh>
+  <mapping path="/assets/*" exclude="true"/>
+  <mapping path="/proof/*" exclude="true"/>
+  <mapping path="/error" exclude="true"/>
+  <mapping path="/admin/*" decorator="admin.jsp"/>
+  <mapping path="/*" decorator="user.jsp"/>
+</sitemesh>
