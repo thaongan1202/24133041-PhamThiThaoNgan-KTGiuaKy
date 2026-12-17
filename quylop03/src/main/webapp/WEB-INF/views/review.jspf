@@ -1,0 +1,9 @@
+<%@ page pageEncoding="UTF-8" %>
+<c:if test="${entry.status=='PENDING'}">
+<form class="review" method="post" action="${ctx}/admin/${kind}/${entry.id}/review">${token}
+<label>Lý do nếu từ chối<input name="reason" maxlength="400" placeholder="Ghi rõ nội dung cần bổ sung"></label>
+<div class="actions">
+<button name="decision" value="APPROVED">Duyệt</button>
+<button class="danger" name="decision" value="REJECTED">Từ chối</button>
+</div></form></c:if>
+<c:if test="${entry.status=='REJECTED'}"><p class="message bad">Lý do từ chối · <c:out value="${entry.reason}"/></p></c:if>
