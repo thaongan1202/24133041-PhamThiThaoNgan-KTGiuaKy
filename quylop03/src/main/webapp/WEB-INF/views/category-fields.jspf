@@ -1,0 +1,5 @@
+<%@ page pageEncoding="UTF-8" %>
+${token}
+<label>Mã danh mục<input name="code" required maxlength="25" pattern="[A-Za-z0-9_\-]{2,25}" value="${fn:escapeXml(empty error ? item.code : param.code)}" placeholder="Ví dụ DM-CLB"></label>
+<label>Tên danh mục<input name="name" required maxlength="100" value="${fn:escapeXml(empty error ? item.name : param.name)}"></label>
+<label>Mô tả<textarea rows="3" name="description" maxlength="400"><c:out value="${empty error ? item.description : param.description}"/></textarea></label>
