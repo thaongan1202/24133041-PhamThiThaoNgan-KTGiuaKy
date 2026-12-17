@@ -1,0 +1,25 @@
+# Local IDE and macOS files
+.DS_Store
+.idea/
+.vscode/
+.classpath
+.project
+.settings/
+*.iml
+~$*
+
+# Maven outputs and runtime data
+target/
+data/
+*.mv.db
+*.trace.db
+*.log
+.env
+.env.*
+
+# Local screenshots, checklists and extracted submission
+/_evidence/
+/TU_CHUP/
+/SUBMISSION/*
+!/SUBMISSION/24133041.docx
+!/SUBMISSION/24133041_03.zip
